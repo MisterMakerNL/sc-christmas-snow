@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "christmas-snow",
+  "name": "Christmas Snow",
+  "kind": "plugin",
+  "version": "1.1.0",
+  "licence": "MIT",
+  "min_app_version": "0.53.0",
+  "summary": "A Christmas night theme, falling snow behind the model and fairy-light icons.",
+  "description": "README.md",
+  "category": "other",
+  "tags": ["theme", "background", "shader", "tint", "christmas", "snow"],
+  "permissions": [],
+  "files": [
+    { "asset": "christmas-snow.zip", "role": "package" },
+    { "path": "screenshots/christmas-tree.webp", "role": "image" }
+  ]
+}
